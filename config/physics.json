@@ -1,0 +1,95 @@
+{
+  "_training_ranges": {
+    "mass_scale": [
+      0.5,
+      2.0
+    ],
+    "friction_scale": [
+      0.4,
+      1.6
+    ],
+    "gravity_z": [
+      -11.3,
+      -8.3
+    ],
+    "default_mass_kg": 1.0,
+    "default_friction": 0.5,
+    "effective_mass_range_kg": [
+      0.5,
+      2.0
+    ],
+    "effective_friction_range": [
+      0.2,
+      0.8
+    ],
+    "effective_gravity_range_mps2": [
+      -11.3,
+      -8.3
+    ]
+  },
+  "held_out_sets": [
+    {
+      "name": "nominal",
+      "mass": 1.0,
+      "friction": 0.5,
+      "gravity_z": -9.81,
+      "relation": "INSIDE — nominal physics"
+    },
+    {
+      "name": "edge_heavy_slippery",
+      "mass": 2.0,
+      "friction": 0.2,
+      "gravity_z": -11.3,
+      "relation": "EDGE — all three at training range boundary"
+    },
+    {
+      "name": "edge_light_grippy",
+      "mass": 0.5,
+      "friction": 0.8,
+      "gravity_z": -8.3,
+      "relation": "EDGE — all three at opposite training range boundary"
+    },
+    {
+      "name": "outside_very_heavy",
+      "mass": 3.0,
+      "friction": 0.5,
+      "gravity_z": -9.81,
+      "relation": "OUTSIDE — mass 3.0 kg exceeds training max 2.0 kg; friction and gravity nominal"
+    },
+    {
+      "name": "outside_very_light",
+      "mass": 0.25,
+      "friction": 0.5,
+      "gravity_z": -9.81,
+      "relation": "OUTSIDE — mass 0.25 kg below training min 0.5 kg; friction and gravity nominal"
+    },
+    {
+      "name": "outside_low_gravity",
+      "mass": 1.0,
+      "friction": 0.5,
+      "gravity_z": -6.0,
+      "relation": "OUTSIDE — gravity -6.0 above training max -8.3 (weaker); mass and friction nominal"
+    },
+    {
+      "name": "outside_high_gravity",
+      "mass": 1.0,
+      "friction": 0.5,
+      "gravity_z": -14.0,
+      "relation": "OUTSIDE — gravity -14.0 below training min -11.3 (stronger); mass and friction nominal"
+    },
+    {
+      "name": "outside_very_slippery",
+      "mass": 1.0,
+      "friction": 0.1,
+      "gravity_z": -9.81,
+      "relation": "OUTSIDE — friction 0.1 below training min 0.2; mass and gravity nominal"
+    },
+    {
+      "name": "outside_combo_hard",
+      "mass": 2.5,
+      "friction": 0.15,
+      "gravity_z": -13.0,
+      "relation": "OUTSIDE — all three outside training range (heavy, slippery, strong gravity)"
+    }
+  ]
+}

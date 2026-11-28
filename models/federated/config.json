@@ -1,0 +1,28 @@
+{
+  "seed": 0,
+  "total_steps": 2000000,
+  "local_steps": 10000,
+  "mass_scale": [
+    [
+      0.5,
+      1.25
+    ],
+    [
+      1.25,
+      2.0
+    ]
+  ],
+  "friction_scale": [
+    0.4,
+    1.6
+  ],
+  "gravity_z": [
+    -11.3,
+    -8.3
+  ],
+  "buffer_per_client": 500000,
+  "learning_starts_per_client": 50,
+  "sync": "equal average actor, critics, target critics and log entropy coefficient",
+  "optimizer_state": "kept local",
+  "replay": "local HER, future, n_sampled_goal=4"
+}

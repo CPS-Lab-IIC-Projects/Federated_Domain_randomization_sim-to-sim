@@ -1,0 +1,36 @@
+{
+  "run_id": "pickandplace_sac_her_baseline_seed0_lr0.0003_entauto_buf1000000",
+  "env_id": "PandaPickAndPlace-v3",
+  "algo": "SAC",
+  "condition": "baseline",
+  "seed": 0,
+  "total_timesteps": 2000000,
+  "start_time": "2026-10-21T09:59:26.972991",
+  "platform": "Linux-6.18.57-2-lts-x86_64-with-glibc2.44",
+  "python_version": "3.14.8 (main, Oct  2 2026, 10:23:31) [GCC 16.2.1 20260810]",
+  "torch_version": "2.12.1+cu130",
+  "sb3_version": "2.9.0",
+  "panda_gym_version": "3.0.7",
+  "sac_hyperparameters": {
+    "learning_rate": 0.0003,
+    "ent_coef": "auto",
+    "gamma": 0.99,
+    "tau": 0.005,
+    "batch_size": 256,
+    "buffer_size": 1000000,
+    "learning_starts": 100,
+    "train_freq": "TrainFreq(frequency=1, unit=<TrainFrequencyUnit.STEP: 'step'>)",
+    "gradient_steps": 1,
+    "target_entropy": "-4.0",
+    "use_sde": false,
+    "policy": "MultiInputPolicy",
+    "device": "cpu"
+  },
+  "replay_buffer_class": "HerReplayBuffer",
+  "replay_buffer_buffer_size": 1000000,
+  "resumes": [],
+  "her_kwargs": {
+    "n_sampled_goal": 4,
+    "goal_selection_strategy": "future"
+  }
+}

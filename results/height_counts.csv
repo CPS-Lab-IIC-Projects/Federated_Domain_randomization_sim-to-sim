@@ -1,0 +1,10 @@
+condition,height_group,successes,episodes
+baseline,Table level,46,55
+baseline,Up to 5 cm,18,34
+baseline,Above 5 cm,0,111
+domain_randomized,Table level,50,55
+domain_randomized,Up to 5 cm,15,34
+domain_randomized,Above 5 cm,0,111
+federated,Table level,42,55
+federated,Up to 5 cm,14,34
+federated,Above 5 cm,0,111
