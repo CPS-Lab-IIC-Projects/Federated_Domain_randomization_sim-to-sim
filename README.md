@@ -12,7 +12,7 @@ Each policy used SAC with HER and was trained for 3 million steps. The fixed and
 
 ## Trained models
 
-The trained model files are shared separately through Google Drive and are not included in this repository. Use the Google Drive link shared by the author to download them.
+The trained model files are shared separately through Google Drive and are not included in this repository.
 
 ## Install
 
