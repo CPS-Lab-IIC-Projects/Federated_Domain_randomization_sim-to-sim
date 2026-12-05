@@ -1,0 +1,17 @@
+000–020 seconds | Three ways to train one robot task
+I compared three ways to train a simulated robot arm to pick up and place a cube. One used fixed physics, one trained while physics changed, and one used two clients with different cube-mass ranges. All three used SAC with HER and reached three million steps.
+
+020–040 seconds | The same test for each model
+I tested each model on the same nine physics settings, with 200 episodes per setting. Six settings used values outside the training ranges. Each model came from one training run.
+
+040–060 seconds | Results on unfamiliar physics
+Across the six unfamiliar settings, fixed physics succeeded in 32.42% of episodes, centralized randomization in 12.42%, and federated training in 33.58%. From two to three million steps, these rates changed by plus 2.17, minus 15.33, and plus 9.33 points.
+
+060–080 seconds | Results on the usual physics setting
+On the usual physics setting, success was 37.5% for fixed physics, 14% for centralized randomization, and 37% for federated training. The centralized score fell from 32.5% at two million steps. I do not yet know why.
+
+080–100 seconds | Success by target height
+Fixed physics reached 52 of 55 table targets and 23 of 34 targets up to five centimetres high. Centralized randomization reached 21 and 7. Federated training reached 52 and 22. All three methods failed on all 111 targets more than five centimetres high.
+
+100–120 seconds | What I will check next
+Federated training had the highest average on the six unfamiliar settings in this run. Each method was trained once, so I need more runs to know if this result holds. I will check why the robot fails to lift or carry the cube, then train with more random seeds and another client split.

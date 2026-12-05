@@ -1,0 +1,11 @@
+3M-step update, 4 December 2026
+
+- Continued the fixed-physics and centralized-randomization models from 2M to 3M steps, keeping their HER replay buffers.
+- Trained a new 3M-step federated model because the earlier saved model did not include the client replay buffers needed to continue training.
+- Tested each model on the same nine physics settings, with 200 episodes per setting.
+- On six settings outside the training ranges: fixed physics scored 389/1200 (32.42%), centralized randomization 149/1200 (12.42%), and federated training 403/1200 (33.58%).
+- Compared with the saved 2M models, these rates changed by +2.17, -15.33 and +9.33 percentage points.
+- On the usual physics setting: fixed physics scored 75/200 (37.5%), centralized randomization 28/200 (14.0%) and federated training 74/200 (37.0%).
+- Corrected the target-height counts for the 3M policies. The earlier federated counts (42/55 table targets and 14/34 raised targets) came from the 2M model. At 3M, successes out of 55 table targets and 34 targets up to 5 cm high were 52/23 for fixed physics, 21/7 for centralized randomization and 52/22 for federated training. All models scored 0/111 on targets more than 5 cm high.
+- The centralized model's lower score needs follow-up. Its usual-physics score fell from 32.5% to 14.0%, while its last training check showed 20%. The reason is unknown.
+- Each method has one training run, and federated training has one client split. These results do not show how much scores may change between runs.
