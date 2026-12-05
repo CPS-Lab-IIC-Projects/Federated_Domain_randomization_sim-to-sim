@@ -10,6 +10,10 @@ This project compares three ways to train a simulated Franka Panda robot arm to 
 
 Each policy used SAC with HER and was trained for 3 million steps. The fixed and centralized policies continued from saved 2 million step models. The federated policy was trained from the start because its earlier saved model did not include the client experience needed to continue.
 
+## Trained models
+
+The trained model files are shared separately through Google Drive and are not included in this repository. Use the Google Drive link shared by the author to download them.
+
 ## Install
 
 Use Python 3.14.x to match the tested setup. A graphical desktop is needed for the windowed demo. Install FFmpeg if you want to record an MP4.
